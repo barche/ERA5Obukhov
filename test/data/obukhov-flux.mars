@@ -1,0 +1,14 @@
+retrieve,
+  class   = ea,
+  dataset = era5,
+  stream  = oper,
+  type    = fc,
+  levtype = sfc,
+  param   = 180.128/181.128/146.128, 
+            # ewss, nsss sshf
+  date    = 19961002/to/19961004,
+  time    = 06/18,
+  step    = 1/2/3/4/5/6/7/8/9/10/11/12,
+  area    = -19.75/-57.25/-20.00/-57.00,
+  grid    = 0.25/0.25,
+  target  = "obukhov-flux.grib"

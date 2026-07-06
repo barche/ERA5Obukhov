@@ -1,0 +1,21 @@
+name = "ERA5Obukhov"
+uuid = "fd83d0fc-5920-455a-a40b-5509f41b3e73"
+version = "0.1.0"
+authors = ["Bart Janssens <bart@bartjanssens.org>"]
+
+[deps]
+CoolProp = "e084ae63-2819-5025-826e-f8e611a84251"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+GRIB = "b16dfd50-4035-11e9-28d4-9dfe17e6779b"
+Unitful = "1986cc42-f94f-5a68-af5c-568840ba703d"
+
+[compat]
+CoolProp = "0.2.2"
+DataFrames = "1.8.2"
+Dates = "1.11.0"
+GRIB = "0.4.0"
+Unitful = "1.28.0"
+
+[workspace]
+projects = ["test"]

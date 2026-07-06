@@ -1,0 +1,13 @@
+retrieve,
+  class   = ea,
+  dataset = era5,
+  stream  = oper,
+  type    = an,
+  levtype = sfc,
+  param   = 167.128/168.128/134.128, 
+            # 2t 2d sp
+  date    = 19961002/to/19961004,
+  time    = 00/01/02/03/04/05/06/07/08/09/10/11/12/13/14/15/16/17/18/19/20/21/22/23,
+  area    = -19.75/-57.25/-20.00/-57.00,
+  grid    = 0.25/0.25,
+  target  = "obukhov-tp.grib"
